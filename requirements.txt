@@ -1,0 +1,10 @@
+pynput==1.7.6
+pywin32==306
+PyQt5==5.15.10
+PyQt-Fluent-Widgets==5.0.0
+mss==10.0.0
+opencv-python==4.8.1.78
+numpy==1.26.0
+APScheduler==6.0.0
+pyinstaller==6.3.0
+screeninfo==0.1.8

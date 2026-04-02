@@ -1,0 +1,35 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# PyInstaller
+dist/
+build/
+
+# Keep spec file
+!jiesheng.spec
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Recordings and outputs (keep folders but ignore contents)
+recordings/*.json
+scripts/*.py
+videos/*.mp4
+
+# Config (local user settings)
+.jiesheng/
